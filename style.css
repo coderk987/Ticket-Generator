@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*:where(:not(iframe, canvas, img, svg, video):not(svg *)) {
+  all: unset;
+  display: revert;
+}
+
+html{
+    scrollbar-width: none;
+}
+
+/* Preferred box-sizing value */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*
+  Remove list styles (bullets/numbers)
+  in case you use it with normalize.css
+*/
+ol, ul {
+  list-style: none;
+}
+
+/* Removes spacing between cells in tables */
+table {
+  border-collapse: collapse;
+}
+
+/* Revert the 'white-space' property for textarea elements on Safari */
+textarea {
+  white-space: revert;
+}
+
+/*ACTUAL CSS START*/
+
+body{
+    width: 100vw;
+    min-height: 100vh;
+    background: #060112;
+    background: linear-gradient(130deg, rgba(6, 1, 18, 1) 30%, rgba(32, 1, 94, 1) 60%, rgba(6, 1, 18, 1) 90%);
+    color: whitesmoke;
+    font-family: Inter;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+}
+
+.top{
+    display: flex;
+    gap: 0.5em;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 2em;
+}
+
+.top>img{
+    height: 30px;
+    width: 30px;
+}
+
+.generate{
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.generate>h2{
+    font-size: 3.2rem;
+    width: 60%;
+    font-weight: 600;
+    text-align: center;
+}
+
+.generate>h3{
+    margin-top: 30px;
+    font-size: 1.2em;
+    word-spacing: 5px;
+    color: lightgrey;
+}
+
+.form{
+    margin: 3em 2em;
+    display: flex;
+    flex-direction: column;
+    min-width: 40%;
+}
+
+.form>span{
+  font-size: 1.2em;
+  font-weight: 500;
+  margin-top: 1em;
+}
+
+.form>input{
+  width: 100%;
+  padding: 1em;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 5px;
+  border: solid 2px rgba(206, 206, 206, 0.4);
+  margin-top: 0.5em;
+}
+
+.upload{
+  width: 100%;
+  padding: 1em;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 5px;
+  border: dashed 2px rgba(206, 206, 206, 0.4);
+  margin-top: 0.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em
+}
+
+.upload>img{
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  border: solid 2px rgba(206, 206, 206, 0.5);
+}
+
+.form>button{
+  width: 100%;
+  padding: 1em;
+  font-size: 1.2em;
+  font-weight: 700;
+  background-color: #F67464;
+  color:rgb(32, 2, 77);
+  margin-top: 1.5em;
+  border-radius: 5px;
+  text-align: center;
+}
+
+#image-input{
+  display:none;
+}
+
+
+.submit{
+    width: 100%;
+    display:none;
+    flex-direction: column;
+    align-items: center;
+}
+
+.submit-title{
+    font-size: 3.2rem;
+    width: 60%;
+    font-weight: 600;
+    text-align: center;
+}
+
+.submit>h3{
+    margin-top: 30px;
+    word-spacing: 5px;
+    color: lightgrey;
+    text-align: center;
+}
+
+.ticket{
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+
+  width: 500px;
+  margin-top: 3em;
+
+  display: grid;
+  grid-template-columns: 7fr 2fr;
+}
+
+.conf>img{
+  height: 40px;
+  width: 40px;
+  margin-right: 0.5em;
+}
+
+.person>img{
+  height: 60px;
+  width: 60px;
+  border-radius: 5px;
+  margin-right: 0.5em
+}
+
+.conf{
+  display: flex;
+  margin-bottom: 2em;
+  padding: 1em;
+}
+
+.conf-text>h3{
+  font-weight: 800;
+}
+
+.conf-text>span{
+  color: gray;
+  font-size: 0.8em;
+}
+
+.person{
+  display: flex;
+  padding: 1em;
+}
+
+.person-text{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.person-text>h3{
+  font-size: 1.3em;
+}
+
+.person-text>span{
+  font-size: 0.7em;
+  color: gray;
+}
+
+.ticket-number{
+  border-left: 2px dashed gray;
+  padding: 1em;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  color: gray;
+  font-size: larger;
+  letter-spacing: 5px;
+}
+
+.grad-text{
+  background: linear-gradient(to right, #F67464, whitesmoke);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
